@@ -1,0 +1,6 @@
+{
+  "name": "VERANDS — On Demand Errand Services",
+  "description": "Ikorodu's trusted on-demand errand service for market runs, gas refills, document collection, bulk deliveries, and diaspora errands with 5-step video proof.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
